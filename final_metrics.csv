@@ -1,0 +1,3 @@
+Method,PSNR,SSIM
+Bicubic,18.684,0.3981
+SOAN pretrained,36.097,0.8909
